@@ -1,4 +1,4 @@
-# 📊 MDIC Data Pipeline
+# 📊 Data-Analytics-Comercio-Exterior
 
 ## 📌 Introdução
 Este projeto tem como objetivo processar e transformar dados brutos do **MDIC** (Ministério do Desenvolvimento, Indústria, Comércio e Serviços) sobre comércio exterior. O fluxo de dados segue um modelo de **camadas em medalhão** para garantir qualidade e acessibilidade, resultando na construção de dashboards no **Power BI**.
@@ -7,7 +7,7 @@ Este projeto tem como objetivo processar e transformar dados brutos do **MDIC** 
 Os dados foram obtidos a partir do site oficial do MDIC:
 🔗 [Base de Dados Bruta - MDIC](https://www.gov.br/mdic/pt-br/assuntos/comercio-exterior/estatisticas/base-de-dados-bruta)
 
-Os arquivos CSV são carregados e processados utilizando **Python (pandas)**.
+Os arquivos CSV são carregados e processados utilizando **Python (requests e pandas)**.
 
 ## 🔄 Transformações Realizadas
 As seguintes transformações foram aplicadas para estruturar os dados:
@@ -24,18 +24,40 @@ As seguintes transformações foram aplicadas para estruturar os dados:
 ✅ **Padronização de Texto:** Ajuste de letras maiúsculas/minúsculas em colunas como nomes de países e municípios.  
 ✅ **Remoção de Duplicatas e Valores Nulos.**
 
-## 📂 Organização das Pastas
-O projeto foi estruturado da seguinte forma:
-```
-/mdic-data-pipeline
-│── data
-│   ├── landing       # Dados brutos (Bronze)
-│   ├── raw           # Dados processados (Prata)
-│   ├── refined       # Dados refinados para análise (Ouro)
-│── notebooks         # Análises exploratórias e ETL
-│── scripts           # Código Python para transformação dos dados
-│── dashboards        # Relatórios e visualizações no Power BI
-│── README.md         # Documentação do projeto
+📂 WORK_ENVIRONMENT
+├── 📂 datalake
+│ ├── 📂 landing
+│ ├─── 📄 EXP_2023_MUN.csv
+│ ├─── 📄 EXP_2023.csv
+│ ├─── 📄 EXP_2024_MUN.csv
+│ ├─── 📄 EXP_2024.csv
+│ ├─── 📄 IMP_2023_MUN.csv
+│ ├─── 📄 IMP_2023.csv
+│ ├─── 📄 IMP_2024_MUN.csv
+│ ├─── 📄 IMP_2024.csv
+│ ├─── 📄 NCM_SH.csv
+│ ├─── 📄 NCM.csv
+│ ├─── 📄 PAIS.csv
+│ ├─── 📄 UF_MUN.csv
+│ ├─── 📄 URF.csv
+│ ├─── 📄 VIA.csv
+│ ├── 📂 silver
+│ │ ├── 📄 exportacao_2023_m.csv
+│ │ ├── 📄 exportacao_2024_m.csv
+│ │ ├── 📄 exportacao_mun_2023_m.csv
+│ │ ├── 📄 exportacao_mun_2024_m.csv
+├── 📂 venv
+├── 📂 workflow
+│ ├── 📂 ingestion
+│ │ ├── 📄 workspace.ipynb
+│ ├── 📂 process
+│ │ ├── 📄 workspace_silver_exp_2023_m.ipynb
+│ │ ├── 📄 workspace_silver_exp_2024_m.ipynb
+│ │ ├── 📄 workspace_silver_exp_mun_2024_m.ipynb
+│ │ ├── 📄 workspace_silver_imp_2023.ipynb
+│ │ ├── 📄 workspace.ipynb
+│ │ ├── 📄 workspace_silver_exp_mun_2023_m.ipynb
+├── 📄 ingestao.md
 ```
 
 ## 📊 Visualização dos Dados
