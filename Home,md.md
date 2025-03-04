@@ -24,40 +24,40 @@ As seguintes transformações foram aplicadas para estruturar os dados:
 ✅ **Padronização de Texto:** Ajuste de letras maiúsculas/minúsculas em colunas como nomes de países e municípios.  
 ✅ **Remoção de Duplicatas e Valores Nulos.**
 
-📂 WORK_ENVIRONMENT
-├── 📂 datalake
-│ ├── 📂 landing
-│ ├─── 📄 EXP_2023_MUN.csv
-│ ├─── 📄 EXP_2023.csv
-│ ├─── 📄 EXP_2024_MUN.csv
-│ ├─── 📄 EXP_2024.csv
-│ ├─── 📄 IMP_2023_MUN.csv
-│ ├─── 📄 IMP_2023.csv
-│ ├─── 📄 IMP_2024_MUN.csv
-│ ├─── 📄 IMP_2024.csv
-│ ├─── 📄 NCM_SH.csv
-│ ├─── 📄 NCM.csv
-│ ├─── 📄 PAIS.csv
-│ ├─── 📄 UF_MUN.csv
-│ ├─── 📄 URF.csv
-│ ├─── 📄 VIA.csv
-│ ├── 📂 silver
-│ │ ├── 📄 exportacao_2023_m.csv
-│ │ ├── 📄 exportacao_2024_m.csv
-│ │ ├── 📄 exportacao_mun_2023_m.csv
-│ │ ├── 📄 exportacao_mun_2024_m.csv
-├── 📂 venv
-├── 📂 workflow
-│ ├── 📂 ingestion
-│ │ ├── 📄 workspace.ipynb
-│ ├── 📂 process
-│ │ ├── 📄 workspace_silver_exp_2023_m.ipynb
-│ │ ├── 📄 workspace_silver_exp_2024_m.ipynb
-│ │ ├── 📄 workspace_silver_exp_mun_2024_m.ipynb
-│ │ ├── 📄 workspace_silver_imp_2023.ipynb
-│ │ ├── 📄 workspace.ipynb
-│ │ ├── 📄 workspace_silver_exp_mun_2023_m.ipynb
-├── 📄 ingestao.md
+📂 WORK_ENVIRONMENT  
+├── 📂 datalake  
+│ ├── 📂 landing  
+│ ├─── 📄 EXP_2023_MUN.csv  
+│ ├─── 📄 EXP_2023.csv  
+│ ├─── 📄 EXP_2024_MUN.csv  
+│ ├─── 📄 EXP_2024.csv  
+│ ├─── 📄 IMP_2023_MUN.csv  
+│ ├─── 📄 IMP_2023.csv  
+│ ├─── 📄 IMP_2024_MUN.csv  
+│ ├─── 📄 IMP_2024.csv  
+│ ├─── 📄 NCM_SH.csv  
+│ ├─── 📄 NCM.csv  
+│ ├─── 📄 PAIS.csv  
+│ ├─── 📄 UF_MUN.csv  
+│ ├─── 📄 URF.csv  
+│ ├─── 📄 VIA.csv  
+│ ├── 📂 silver  
+│ │ ├── 📄 exportacao_2023_m.csv  
+│ │ ├── 📄 exportacao_2024_m.csv  
+│ │ ├── 📄 exportacao_mun_2023_m.csv  
+│ │ ├── 📄 exportacao_mun_2024_m.csv  
+├── 📂 venv  
+├── 📂 workflow  
+│ ├── 📂 ingestion  
+│ │ ├── 📄 workspace.ipynb  
+│ ├── 📂 process  
+│ │ ├── 📄 workspace_silver_exp_2023_m.ipynb  
+│ │ ├── 📄 workspace_silver_exp_2024_m.ipynb  
+│ │ ├── 📄 workspace_silver_exp_mun_2024_m.ipynb  
+│ │ ├── 📄 workspace_silver_imp_2023.ipynb  
+│ │ ├── 📄 workspace.ipynb  
+│ │ ├── 📄 workspace_silver_exp_mun_2023_m.ipynb  
+├── 📄 ingestao.md  
 ```
 
 ## 📊 Visualização dos Dados
